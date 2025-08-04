@@ -44,3 +44,71 @@
 
 # \- Arif
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+smart-traffic-management/
+│
+├── detection_module/
+│   ├── vehicle_count.py
+│   ├── rule_violation.py
+│   ├── emergency_detect.py
+│   ├── accident_detect.py
+│
+├── signal_logic/
+│   └── controller.py
+│
+├── segmentation/
+│   └── footpath_detect.py
+│
+├── logs/
+│   └── logger.py
+│
+├── dashboard/
+│   ├── app.py
+│   └── templates/
+│       └── dashboard.html
+│
+└── README.md
