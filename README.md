@@ -38,7 +38,7 @@
 
 # 
 
-# \- Mohan (Lead)
+# \- Mohan 
 
 # \- Afifa
 
